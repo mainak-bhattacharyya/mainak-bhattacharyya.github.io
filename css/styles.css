@@ -228,3 +228,23 @@ body.dark-mode footer {
     margin-bottom: 8px;   /* spacing between items */
     line-height: 1.5;     /* better readability */
 }
+
+.contact-container {
+    display: flex;
+    justify-content: space-between; /* pushes left & right apart */
+    align-items: flex-start;
+}
+
+.contact-left {
+    max-width: 60%;
+}
+
+.contact-right i,
+.contact-right span {
+    margin-right: 6px;
+}
+
+.contact-right {
+    display: flex;
+    justify-content: flex-end;
+}
